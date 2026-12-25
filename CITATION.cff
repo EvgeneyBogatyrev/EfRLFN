@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use EfRLFN, please cite the published ICLR 2026 paper below."
+title: "EfRLFN: Efficient Real-time Super-Resolution"
+type: software
+authors:
+  - name: "MSU Graphics & Media Lab"
+repository-code: "https://github.com/EvgeneyBogatyrev/EfRLFN"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Exploring Real-Time Super-Resolution: Benchmarking and Fine-Tuning for Streaming Content"
+  authors:
+    - family-names: Bogatyrev
+      given-names: Evgeney
+    - family-names: Abud
+      given-names: Khaled
+    - family-names: Molodetskikh
+      given-names: Ivan
+    - family-names: Alutis
+      given-names: Nikita
+    - family-names: Vatolin
+      given-names: Dmitriy
+  collection-title: "International Conference on Learning Representations"
+  year: 2026
+  volume: "2026"
+  start: 31499
+  end: 31523
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/34fd1a124705103a145451d88e6df231-Abstract-Conference.html"

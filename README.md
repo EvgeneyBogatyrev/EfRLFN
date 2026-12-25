@@ -97,18 +97,29 @@ You are free to use, modify, and distribute this code for academic and commercia
 
 ## Citation
 
-If you find this work useful for your research, please cite our ICLR 2026 paper:
+If you use EfRLFN in your work, please cite the published [ICLR 2026 paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/34fd1a124705103a145451d88e6df231-Abstract-Conference.html) (preferred citation):
 
-ArXiv:
+```bibtex
+@inproceedings{ICLR2026_34fd1a12,
+  author = {Bogatyrev, Evgeney and Abud, Khaled and Molodetskikh, Ivan and Alutis, Nikita and Vatolin, Dmitriy},
+  booktitle = {International Conference on Learning Representations},
+  editor = {C. Vondrick and B. Hariharan and C. Raffel and L. Pinto and D. Yang and A. Faust},
+  pages = {31499--31523},
+  title = {Exploring Real-Time Super-Resolution: Benchmarking and Fine-Tuning for Streaming Content},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/file/34fd1a124705103a145451d88e6df231-Paper-Conference.pdf},
+  volume = {2026},
+  year = {2026}
+}
+```
+
+The [arXiv preprint](https://arxiv.org/abs/2602.11339) is an earlier version of the same work. If citing the preprint specifically, use:
+
 ```bibtex
 @article{bogatyrev2026exploring,
   title={Exploring Real-Time Super-Resolution: Benchmarking and Fine-Tuning for Streaming Content},
   author={Bogatyrev, Evgeney and Abud, Khaled and Molodetskikh, Ivan and Alutis, Nikita and Vatolin, Dmitriy},
   journal={arXiv preprint arXiv:2602.11339},
-  year={2026}
+  year={2026},
+  doi={10.48550/arXiv.2602.11339}
 }
 ```
-
-ICLR:<br>
-TODO
-
